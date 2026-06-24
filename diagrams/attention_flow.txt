@@ -1,0 +1,10 @@
+Q_t
+ |
+ v
+Compare with all K
+ |
+ v
+Softmax
+ |
+ v
+Weighted sum of V

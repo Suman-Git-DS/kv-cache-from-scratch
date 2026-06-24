@@ -1,0 +1,9 @@
+Step 1:
+[Ram]
+K: [K1]
+V: [V1]
+
+Step 2:
+[Ram, is]
+K: [K1, K2]
+V: [V1, V2]
